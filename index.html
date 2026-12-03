@@ -3,64 +3,173 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Khatarnak Khiladi — iOS Sideloading</title>
+  <title>Khatarnak Khiladi — 25 Certs Installer</title>
   <style>
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: #0b0f17;
       color: #f8fafc;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
       padding: 20px;
     }
-    .card {
-      max-width: 440px;
-      width: 100%;
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .hero {
       background: #131a26;
       border: 1px solid #1e293b;
-      border-radius: 24px;
-      padding: 28px;
-      text-align: center;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-    }
-    img.logo {
-      width: 92px;
-      height: 92px;
       border-radius: 22px;
-      margin-bottom: 16px;
+      padding: 24px;
+      text-align: center;
+      margin-bottom: 18px;
     }
-    h1 { font-size: 24px; margin: 0 0 8px; }
-    p { color: #94a3b8; font-size: 15px; line-height: 1.5; margin: 0 0 24px; }
+    .hero img {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .sub { color: #94a3b8; font-size: 14px; margin: 0 0 16px; }
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
     .btn {
-      display: block;
-      width: 100%;
-      padding: 14px 0;
-      margin-bottom: 12px;
-      border-radius: 14px;
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 12px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 16px;
-      box-sizing: border-box;
+      font-size: 14px;
+      color: #fff;
     }
-    .btn-primary { background: #16a34a; color: #fff; }
-    .btn-secondary { background: #1e293b; color: #e2e8f0; }
-    .btn-tg { background: #0284c7; color: #fff; }
-    .btn-yt { background: #dc2626; color: #fff; }
+    .btn-green { background: #16a34a; }
+    .btn-purple { background: #7c3aed; }
+    .btn-tg { background: #0284c7; }
+    .btn-yt { background: #dc2626; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .cert-card {
+      background: #131a26;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cert-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .cert-title {
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .badge-ok {
+      background: rgba(22, 163, 74, 0.2);
+      color: #4ade80;
+      border: 1px solid rgba(74, 222, 128, 0.4);
+    }
+    .badge-rev {
+      background: rgba(239, 68, 68, 0.16);
+      color: #f87171;
+      border: 1px solid rgba(248, 113, 113, 0.35);
+    }
+    .cert-desc {
+      font-size: 12px;
+      color: #94a3b8;
+      line-height: 1.4;
+    }
+    .install-btn {
+      display: block;
+      text-align: center;
+      padding: 10px;
+      border-radius: 11px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13px;
+      background: #16a34a;
+      color: #fff;
+    }
+    .install-btn.disabled {
+      background: #1e293b;
+      color: #64748b;
+      pointer-events: none;
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <img class="logo" src="./assets/icon.png" alt="Khatarnak Khiladi Logo" />
-    <h1>Khatarnak Khiladi</h1>
-    <p>No PC iOS Sideloading, Custom IPAs &amp; Tools directly on your iPhone.</p>
+  <div class="wrap">
+    <div class="hero">
+      <img src="./assets/icon.png" alt="Khatarnak Khiladi Logo" />
+      <h1>Khatarnak Khiladi</h1>
+      <p class="sub">25 Certificates Installer Slots • Active Certificate Install Option</p>
+      <div class="top-actions">
+        <a class="btn btn-purple" href="sidestore://source?url=https://samtiger1.github.io/Tiger-installer/source.json">Add to SideStore</a>
+        <a class="btn btn-green" href="./source.json">Source JSON</a>
+        <a class="btn btn-tg" href="https://t.me/khatarnakkhiladi0">Telegram</a>
+        <a class="btn btn-yt" href="https://youtube.com/@khatarnakkhiladi1?si=l89IfwFsCql_4Bwj">YouTube</a>
+      </div>
+    </div>
 
-    <a class="btn btn-primary" href="./source.json">View Source JSON</a>
-    <a class="btn btn-secondary" href="sidestore://source?url=https://samtiger1.github.io/Tiger-installer/source.json">Add Source to SideStore</a>
-    <a class="btn btn-tg" href="https://t.me/khatarnakkhiladi0">Join Telegram Channel</a>
-    <a class="btn btn-yt" href="https://youtube.com/@khatarnakkhiladi1?si=l89IfwFsCql_4Bwj">Watch on YouTube</a>
+    <div class="grid" id="certGrid"></div>
   </div>
+
+  <script>
+    // Yahan 1 se 25 tak certificates ki list hai.
+    // Jis certificate ko working dikhana ho, uska working: true aur installUrl daal dein.
+    const certs = Array.from({ length: 25 }, (_, i) => {
+      const num = i + 1;
+      return {
+        id: num,
+        name: `Certificate #${num}`,
+        working: num === 1, // Example: Cert #1 active; baaki mein working: true karke link daalein
+        installUrl: num === 1 ? "itms-services://?action=download-manifest&url=https://samtiger1.github.io/Tiger-installer/manifest-1.plist" : ""
+      };
+    });
+
+    const grid = document.getElementById("certGrid");
+    certs.forEach((c) => {
+      const card = document.createElement("div");
+      card.className = "cert-card";
+      card.innerHTML = `
+        <div>
+          <div class="cert-head">
+            <span class="cert-title">${c.name}</span>
+            <span class="badge ${c.working ? "badge-ok" : "badge-rev"}">
+              ${c.working ? "WORKING" : "INACTIVE"}
+            </span>
+          </div>
+          <div class="cert-desc">
+            ${c.working
+              ? "Certificate active hai — neeche Install par tap karein."
+              : "Abhi inactive/unconfigured slot — active link add karne par Install enable hoga."}
+          </div>
+        </div>
+        <a class="install-btn ${c.working ? "" : "disabled"}" href="${c.working ? c.installUrl : "#"}">
+          ${c.working ? "Install" : "Unavailable"}
+        </a>
+      `;
+      grid.appendChild(card);
+    });
+  </script>
 </body>
 </html>
