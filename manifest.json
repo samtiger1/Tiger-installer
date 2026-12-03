@@ -1,11 +1,11 @@
 {
   "name": "Khatarnak Khiladi",
   "identifier": "com.samtiger1.khatarnakkhiladi.source",
-  "subtitle": "iOS Sideloading & Custom IPAs",
-  "description": "Official IPA & Sideloading Source by Khatarnak Khiladi",
+  "subtitle": "iOS Sideloading, Custom IPAs & Mods",
+  "description": "Official Source by Khatarnak Khiladi — Telegram @khatarnakkhiladi0",
   "iconURL": "https://samtiger1.github.io/Tiger-installer/assets/icon.png",
   "website": "https://t.me/khatarnakkhiladi0",
-  "tintColor": "#16A34A",
+  "tintColor": "#2563EB",
   "featuredApps": [
     "com.SideStore.SideStore"
   ],
@@ -29,29 +29,29 @@
       ]
     },
     {
-      "name": "Khatarnak Custom IPA",
-      "bundleIdentifier": "com.samtiger1.khatarnakkhiladi.ipa",
-      "developerName": "Khatarnak Khiladi",
-      "subtitle": "Custom Modded IPA",
-      "localizedDescription": "Custom modded IPA for iOS.",
-      "iconURL": "https://samtiger1.github.io/Tiger-installer/assets/icon.png",
-      "tintColor": "#16A34A",
-      "category": "games",
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "khanhduytran0",
+      "subtitle": "Run unsigned IPAs inside LiveContainer",
+      "localizedDescription": "Run multiple iOS apps inside one container without hitting Apple ID limits.",
+      "iconURL": "https://samtiger1.github.io/Tiger-installer/assets/icon-livecontainer.png",
+      "tintColor": "#2563EB",
+      "category": "utilities",
       "versions": [
         {
-          "version": "1.0.0",
-          "date": "2026-12-04",
-          "size": 50000000,
-          "downloadURL": "https://YOUR_DIRECT_IPA_DOWNLOAD_LINK.ipa"
+          "version": "3.2.0",
+          "date": "2026-12-01",
+          "size": 30000000,
+          "downloadURL": "https://github.com/khanhduytran0/LiveContainer/releases/latest/download/LiveContainer.ipa"
         }
       ]
     }
   ],
   "news": [
     {
-      "title": "Welcome to Khatarnak Khiladi",
-      "identifier": "news-khatarnak-khiladi-2026",
-      "caption": "Join Telegram @khatarnakkhiladi0 and subscribe on YouTube for latest updates.",
+      "title": "HEXEditor & GTA V IPAs Available",
+      "identifier": "news-khatarnak-all-2026",
+      "caption": "Download HEXEditor & custom IPAs from Telegram @khatarnakkhiladi0 and subscribe on YouTube.",
       "date": "2026-12-04",
       "tintColor": "#16A34A",
       "url": "https://t.me/khatarnakkhiladi0",
