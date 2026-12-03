@@ -1,267 +1,66 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tiger Installer</title>
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#10131c">
-
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;background:#0b0d12;color:#fff;
- font-family:-apple-system,BlinkMacSystemFont,sans-serif;
- padding:22px 17px 40px;
-}
-header{display:flex;align-items:center;gap:13px;margin-bottom:30px}
-.logo{font-size:42px}
-h1{font-size:22px;margin:0;letter-spacing:1px}
-small,.muted{color:#a0a7b5}
-.gold{color:#f2b544}
-.hero{
- background:linear-gradient(140deg,#252a35,#11141c);
- border:1px solid #594523;border-radius:22px;
- padding:23px;margin-bottom:25px;
-}
-.hero h2{font-size:27px;margin:10px 0}
-.card{
- background:#171c26;border:1px solid #303744;
- padding:19px;border-radius:18px;margin:13px 0;
-}
-h2{font-size:20px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tool{
- background:#171c26;border:1px solid #303744;
- padding:18px 12px;border-radius:17px;min-height:110px;
-}
-.tool strong{display:block;margin-top:12px}
-.tool span{font-size:25px}
-.upload{
- display:block;width:100%;padding:15px;border:0;
- border-radius:12px;background:linear-gradient(100deg,#f6c45d,#d99224);
- color:#171717;font-weight:800;font-size:15px;
- text-align:center;cursor:pointer;
-}
-input[type=file]{display:none}
-.search{
- width:100%;padding:14px;margin:12px 0;
- background:#0d121b;border:1px solid #394252;
- border-radius:12px;color:white;font-size:15px;
-}
-.app-row{
- background:linear-gradient(145deg,#202735,#121720);
- border:1px solid #394252;border-radius:15px;
- padding:15px;margin:12px 0;
- display:flex;justify-content:space-between;
- align-items:center;gap:10px;
-}
-.app-info{min-width:0;overflow-wrap:anywhere}
-.app-name{font-weight:700;display:block;margin-bottom:7px}
-.app-meta{font-size:12px;color:#a0a7b5;line-height:1.8}
-.remove,.clear{
- background:#493039;color:#fff;border:0;
- padding:10px 13px;border-radius:9px;flex-shrink:0;
- font-weight:700;
-}
-.clear{width:100%;margin-top:12px;padding:13px}
-.status{color:#f2b544;font-weight:700}
-footer{text-align:center;color:#788397;margin-top:35px;font-size:12px}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khatarnak Khiladi — iOS Sideloading</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b0f17;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      max-width: 440px;
+      width: 100%;
+      background: #131a26;
+      border: 1px solid #1e293b;
+      border-radius: 24px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+    img.logo {
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    p { color: #94a3b8; font-size: 15px; line-height: 1.5; margin: 0 0 24px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 0;
+      margin-bottom: 12px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+    .btn-primary { background: #16a34a; color: #fff; }
+    .btn-secondary { background: #1e293b; color: #e2e8f0; }
+    .btn-tg { background: #0284c7; color: #fff; }
+    .btn-yt { background: #dc2626; color: #fff; }
+  </style>
 </head>
-
 <body>
-<header>
- <div class="logo">🐯</div>
- <div>
-  <h1>TIGER <span class="gold">INSTALLER</span></h1>
-  <small>PERSONAL IPA MANAGER • V2.3</small>
- </div>
-</header>
+  <div class="card">
+    <img class="logo" src="./assets/icon.png" alt="Khatarnak Khiladi Logo" />
+    <h1>Khatarnak Khiladi</h1>
+    <p>No PC iOS Sideloading, Custom IPAs &amp; Tools directly on your iPhone.</p>
 
-<div class="hero">
- <small class="gold">WELCOME TO TIGER INSTALLER</small>
- <h2>Your Apps.<br>Your Control.</h2>
- <p class="muted">Manage your IPA file details from one dashboard.</p>
-</div>
-
-<div class="card">
- <h2>📦 Import IPA</h2>
- <p class="muted">Select an IPA file from your iPhone.</p>
- <label class="upload" for="ipa">＋ SELECT IPA FILE</label>
- <input id="ipa" type="file" accept=".ipa">
- <div id="result" class="app-meta">No file selected</div>
-</div>
-
-<h2>My Tools</h2>
-<div class="grid">
- <div class="tool"><span>📁</span><strong>My Apps</strong><small>App library</small></div>
- <div class="tool"><span>🛡️</span><strong>Certificates</strong><small>Signing details</small></div>
- <div class="tool"><span>✍️</span><strong>IPA Signer</strong><small>Signing workspace</small></div>
- <div class="tool"><span>⚙️</span><strong>Settings</strong><small>App preferences</small></div>
-</div>
-
-<div class="card">
- <h2>📁 My Apps</h2>
- <p class="muted">Total Apps: <strong class="gold" id="appCount">0</strong></p>
- <input id="search" class="search" type="search" placeholder="🔍 Search your apps...">
- <div id="appList" class="muted">No apps added yet.</div>
- <button class="clear" id="clearAll">CLEAR ALL APPS</button>
-</div>
-
-<div class="card">
- <h2>🛡️ Signing Status</h2>
- <p class="status">● Not connected</p>
- <p class="muted">No signing certificate connected.</p>
- <p class="muted">Actual signing and installation require a separate authorized workflow.</p>
-</div>
-
-<footer>TIGER INSTALLER • V2.3 • MADE FOR iPHONE 🐯</footer>
-
-<script>
-const picker=document.getElementById("ipa");
-const result=document.getElementById("result");
-const appList=document.getElementById("appList");
-const appCount=document.getElementById("appCount");
-const search=document.getElementById("search");
-const clearAll=document.getElementById("clearAll");
-
-let apps=[];
-try{
- apps=JSON.parse(localStorage.getItem("tigerApps")||"[]");
- if(!Array.isArray(apps))apps=[];
-}catch(e){apps=[];}
-
-function saveApps(){
- try{
-  localStorage.setItem("tigerApps",JSON.stringify(apps));
-  return true;
- }catch(e){
-  result.textContent="Storage unavailable. Changes could not be saved.";
-  return false;
- }
-}
-
-function renderApps(){
- appList.innerHTML="";
- appCount.textContent=apps.length;
-
- const query=search.value.toLowerCase().trim();
- const filtered=apps
-  .map((app,index)=>({...app,index}))
-  .filter(app=>(app.name||"").toLowerCase().includes(query));
-
- if(apps.length===0){
-  appList.textContent="No apps added yet.";
-  return;
- }
-
- if(filtered.length===0){
-  appList.textContent="No matching apps found.";
-  return;
- }
-
- filtered.forEach(app=>{
-  const row=document.createElement("div");
-  row.className="app-row";
-
-  const info=document.createElement("div");
-  info.className="app-info";
-
-  const name=document.createElement("span");
-  name.className="app-name";
-  name.textContent=app.name||"Unknown IPA";
-
-  const meta=document.createElement("div");
-  meta.className="app-meta";
-
-  let date="Date unavailable";
-  if(app.date){
-   const parsed=new Date(app.date);
-   if(!isNaN(parsed))date=parsed.toLocaleDateString();
-  }
-
-  meta.textContent="📦 "+(app.size||"0")+" MB";
-  meta.append(document.createElement("br"));
-  meta.append("📅 Added: "+date);
-  info.append(name,meta);
-
-  const remove=document.createElement("button");
-  remove.className="remove";
-  remove.textContent="Remove";
-
-  remove.addEventListener("click",()=>{
-   const previous=[...apps];
-   apps.splice(app.index,1);
-   if(saveApps())renderApps();
-   else apps=previous;
-   renderApps();
-  });
-
-  row.append(info,remove);
-  appList.append(row);
- });
-}
-
-picker.addEventListener("change",()=>{
- const file=picker.files[0];
- if(!file)return;
-
- if(!file.name.toLowerCase().endsWith(".ipa")){
-  result.textContent="Please select an IPA file.";
-  picker.value="";
-  return;
- }
-
- const previous=[...apps];
- const size=(file.size/1024/1024).toFixed(2);
-
- apps.push({
-  name:file.name,
-  size:size,
-  date:new Date().toISOString()
- });
-
- if(saveApps()){
-  result.textContent="✓ App details added successfully.";
- }else{
-  apps=previous;
- }
-
- renderApps();
- picker.value="";
-});
-
-search.addEventListener("input",renderApps);
-
-clearAll.addEventListener("click",()=>{
- if(apps.length===0){
-  result.textContent="App list is already empty.";
-  return;
- }
-
- if(confirm("Are you sure you want to clear all app entries?")){
-  const previous=[...apps];
-  apps=[];
-  if(saveApps()){
-   result.textContent="All app entries cleared.";
-  }else{
-   apps=previous;
-  }
-  renderApps();
- }
-});
-
-renderApps();
-
-if("serviceWorker" in navigator){
- window.addEventListener("load",()=>{
-  navigator.serviceWorker.register("./sw.js")
-   .catch(error=>console.log("SW error:",error));
- });
-}
-</script>
+    <a class="btn btn-primary" href="./source.json">View Source JSON</a>
+    <a class="btn btn-secondary" href="sidestore://source?url=https://samtiger1.github.io/Tiger-installer/source.json">Add Source to SideStore</a>
+    <a class="btn btn-tg" href="https://t.me/khatarnakkhiladi0">Join Telegram Channel</a>
+    <a class="btn btn-yt" href="https://youtube.com/@khatarnakkhiladi1?si=l89IfwFsCql_4Bwj">Watch on YouTube</a>
+  </div>
 </body>
 </html>
