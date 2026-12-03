@@ -1,69 +1,120 @@
-Click karte hi open hone ke liye aapke paas jo links already maujood hain, unhe clean clickable buttons/links ki tarah use kiya ja sakta hai—dhyaan rahe ki aise links chat mein ya webpage par tabhi khulenge jab unka destination URL valid ho aur GitHub Pages (samtiger1.github.io/Tiger-installer/) live/configured ho.
-Direct Clickable Links
- * GitHub Pages Website: Khatarnak Khiladi Installer
- * Source JSON: source.json
- * SideStore Source Link: Add to SideStore
- * Telegram Channel: Telegram — @khatarnakkhiladi0
- * YouTube Channel: YouTube — @khatarnakkhiladi1
-index.html Mein Click Karte Hi Open Hone Wale Buttons (Copy-Paste)
-Agar aap chahte hain ki website par kisi bhi button par tap karte hi link turant open ho (aur block ya target="_blank" ke issues na aayein), toh links mein simple <a href="..."> use karein:
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Khatarnak Khiladi</title>
+  <title>Khatarnak Khiladi — Installer</title>
   <style>
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0b0f17;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, #070b14 55%, #05070d 100%);
       color: #f8fafc;
-      padding: 20px;
+      min-height: 100vh;
+      padding: 20px 14px 40px;
     }
-    .box {
-      max-width: 520px;
+    .app {
+      max-width: 720px;
       margin: 0 auto;
-      background: #131a26;
-      border: 1px solid #1e293b;
-      border-radius: 20px;
-      padding: 20px;
     }
-    h1 { margin: 0 0 14px; font-size: 22px; text-align: center; }
+    .top-card {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 24px;
+      padding: 22px 18px;
+      text-align: center;
+      margin-bottom: 16px;
+      backdrop-filter: blur(12px);
+    }
+    .logo {
+      width: 74px;
+      height: 74px;
+      border-radius: 20px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.3px;
+    }
+    .subtitle {
+      margin: 0 0 16px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
     .btn {
       display: block;
+      padding: 12px 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      color: #ffffff;
       text-align: center;
-      padding: 12px;
-      margin-bottom: 10px;
-      border-radius: 12px;
-      text-decoration: none;
-      font-weight: 600;
-      color: #fff;
-      background: #16a34a;
     }
-    .btn.tg { background: #0284c7; }
-    .btn.yt { background: #dc2626; }
-    .btn.ss { background: #7c3aed; }
-    .cert-row {
+    .btn-sidestore { background: linear-gradient(135deg, #6d28d9, #4f46e5); }
+    .btn-json { background: linear-gradient(135deg, #16a34a, #15803d); }
+    .btn-tg { background: linear-gradient(135deg, #0284c7, #0369a1); }
+    .btn-yt { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin: 18px 4px 10px;
+    }
+    .cert-list {
       display: flex;
-      justify-content: space-between;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cert-item {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 18px;
+      padding: 14px 16px;
+      display: flex;
       align-items: center;
-      background: #0f1622;
-      border: 1px solid #1e293b;
-      border-radius: 12px;
-      padding: 10px 14px;
-      margin-bottom: 8px;
+      justify-content: space-between;
+      gap: 12px;
     }
-    .cert-link {
-      padding: 7px 14px;
-      border-radius: 9px;
-      text-decoration: none;
+    .cert-meta {
+      min-width: 0;
+    }
+    .cert-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .cert-status {
+      font-size: 12px;
       font-weight: 600;
-      font-size: 13px;
-      background: #16a34a;
-      color: #fff;
     }
-    .cert-link.off {
+    .status-active { color: #4ade80; }
+    .status-inactive { color: #94a3b8; }
+
+    .install-btn {
+      flex-shrink: 0;
+      padding: 10px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      background: #22c55e;
+    }
+    .install-btn.off {
       background: #1e293b;
       color: #64748b;
       pointer-events: none;
@@ -71,40 +122,53 @@ Agar aap chahte hain ki website par kisi bhi button par tap karte hi link turant
   </style>
 </head>
 <body>
-  <div class="box">
-    <h1>Khatarnak Khiladi</h1>
-    <a class="btn ss" href="sidestore://source?url=https://samtiger1.github.io/Tiger-installer/source.json">Add Source to SideStore</a>
-    <a class="btn" href="./source.json">Open source.json</a>
-    <a class="btn tg" href="https://t.me/khatarnakkhiladi0">Open Telegram</a>
-    <a class="btn yt" href="https://youtube.com/@khatarnakkhiladi1?si=l89IfwFsCql_4Bwj">Open YouTube</a>
-    <div id="certs"></div>
+  <div class="app">
+    <div class="top-card">
+      <img class="logo" src="./assets/icon.png" alt="Khatarnak Khiladi" />
+      <h1>Khatarnak Khiladi</h1>
+      <p class="subtitle">AltLoad Style Store • 25 Certificate Slots</p>
+      <div class="actions">
+        <a class="btn btn-sidestore" href="sidestore://source?url=https://samtiger1.github.io/Tiger-installer/source.json">Add to SideStore</a>
+        <a class="btn btn-json" href="./source.json">Source JSON</a>
+        <a class="btn btn-tg" href="https://t.me/khatarnakkhiladi0">Telegram</a>
+        <a class="btn btn-yt" href="https://youtube.com/@khatarnakkhiladi1?si=l89IfwFsCql_4Bwj">YouTube</a>
+      </div>
+    </div>
+
+    <div class="section-title">Certificates (1 – 25)</div>
+    <div class="cert-list" id="certList"></div>
   </div>
 
   <script>
-    // Jis certificate slot ko active rakhna ho, uska enabled: true aur url daal dein
-    const list = Array.from({ length: 25 }, (_, idx) => {
-      const n = idx + 1;
+    // Kisi bhi certificate ko active karne ke liye uske slot mein:
+    // active: true aur url: "apna-install-ya-manifest-link" set karein.
+    const certificates = Array.from({ length: 25 }, (_, index) => {
+      const num = index + 1;
       return {
-        name: `Certificate #${n}`,
-        enabled: false,
+        slot: num,
+        title: `Certificate #${num}`,
+        active: false,
         url: "#"
       };
     });
 
-    const wrap = document.getElementById("certs");
-    list.forEach((item) => {
+    const container = document.getElementById("certList");
+    certificates.forEach((cert) => {
       const row = document.createElement("div");
-      row.className = "cert-row";
+      row.className = "cert-item";
       row.innerHTML = `
-        <span>${item.name}</span>
-        <a class="cert-link ${item.enabled ? "" : "off"}" href="${item.enabled ? item.url : "#"}">
-          ${item.enabled ? "Install" : "Unavailable"}
+        <div class="cert-meta">
+          <div class="cert-name">${cert.title}</div>
+          <div class="cert-status ${cert.active ? "status-active" : "status-inactive"}">
+            ${cert.active ? "Active — Ready to Install" : "Not Active"}
+          </div>
+        </div>
+        <a class="install-btn ${cert.active ? "" : "off"}" href="${cert.active ? cert.url : "#"}">
+          ${cert.active ? "Install" : "Unavailable"}
         </a>
       `;
-      wrap.appendChild(row);
+      container.appendChild(row);
     });
   </script>
 </body>
 </html>
-
-Kya aap kisi khaas button ya app ke liye exact itms-services:// ya .ipa link fit karwana chahte hain?
