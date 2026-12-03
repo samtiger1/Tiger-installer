@@ -9,44 +9,31 @@
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #172554 0%, #070b14 50%, #04060c 100%);
+      background: radial-gradient(circle at top, #172554 0%, #070b14 55%, #03050a 100%);
       color: #f8fafc;
       min-height: 100vh;
-      padding: 18px 14px 48px;
+      padding: 18px 14px 50px;
     }
-    .wrap {
-      max-width: 760px;
-      margin: 0 auto;
-    }
+    .wrap { max-width: 740px; margin: 0 auto; }
     .hero {
-      background: rgba(15, 23, 42, 0.9);
+      background: rgba(15, 23, 42, 0.92);
       border: 1px solid rgba(148, 163, 184, 0.18);
-      border-radius: 26px;
-      padding: 24px 18px;
+      border-radius: 24px;
+      padding: 22px 18px;
       text-align: center;
       margin-bottom: 16px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
     .logo {
-      width: 78px;
-      height: 78px;
-      border-radius: 20px;
+      width: 74px;
+      height: 74px;
+      border-radius: 18px;
       object-fit: cover;
       border: 1px solid rgba(255, 255, 255, 0.18);
       margin-bottom: 10px;
       background: #1e293b;
     }
-    h1 {
-      margin: 0 0 6px;
-      font-size: 27px;
-      font-weight: 800;
-      color: #ffffff;
-    }
-    .sub {
-      margin: 0 0 18px;
-      font-size: 13px;
-      color: #cbd5e1;
-    }
+    h1 { margin: 0 0 6px; font-size: 26px; font-weight: 800; color: #ffffff; }
+    .sub { margin: 0 0 16px; font-size: 13px; color: #cbd5e1; }
     .quick-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -54,11 +41,11 @@
     }
     .qbtn {
       display: block;
-      padding: 13px 12px;
-      border-radius: 14px;
+      padding: 12px;
+      border-radius: 13px;
       text-decoration: none;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 13px;
       color: #ffffff;
       text-align: center;
     }
@@ -67,15 +54,48 @@
     .q-tg { background: linear-gradient(135deg, #0284c7, #0369a1); }
     .q-yt { background: linear-gradient(135deg, #dc2626, #b91c1c); }
 
+    .step-card {
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 20px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.18);
+      color: #60a5fa;
+      margin-bottom: 8px;
+    }
+    .step-title { font-size: 17px; font-weight: 700; margin: 0 0 6px; color: #ffffff; }
+    .step-desc { font-size: 13px; color: #94a3b8; margin: 0 0 12px; line-height: 1.45; }
+    .full-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 12px;
+      border-radius: 13px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      color: #ffffff;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    }
+
     .tabs {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
-      background: rgba(15, 23, 42, 0.9);
+      background: rgba(15, 23, 42, 0.92);
       border: 1px solid rgba(148, 163, 184, 0.15);
       border-radius: 16px;
       padding: 6px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     .tab-btn {
       border: none;
@@ -87,65 +107,43 @@
       background: transparent;
       color: #94a3b8;
     }
-    .tab-btn.active {
-      background: #2563eb;
-      color: #ffffff;
-    }
-
+    .tab-btn.active { background: #2563eb; color: #ffffff; }
     .panel { display: none; }
     .panel.active { display: block; }
 
-    .list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .list { display: flex; flex-direction: column; gap: 10px; }
     .card {
-      background: rgba(15, 23, 42, 0.92);
+      background: rgba(15, 23, 42, 0.94);
       border: 1px solid rgba(148, 163, 184, 0.15);
-      border-radius: 18px;
-      padding: 14px 16px;
+      border-radius: 16px;
+      padding: 13px 15px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
     }
-    .left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
+    .left { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .app-icon {
-      width: 46px;
-      height: 46px;
-      border-radius: 12px;
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
       object-fit: cover;
       background: #1e293b;
       flex-shrink: 0;
     }
-    .title {
-      font-size: 15px;
-      font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 3px;
-    }
-    .desc {
-      font-size: 12px;
-      color: #94a3b8;
-    }
-    .status-ok { color: #4ade80; font-weight: 600; }
-    .status-off { color: #94a3b8; }
+    .title { font-size: 14px; font-weight: 700; color: #ffffff; margin-bottom: 3px; }
+    .desc { font-size: 12px; color: #94a3b8; }
+    .ok { color: #4ade80; font-weight: 600; }
 
     .action-btn {
       flex-shrink: 0;
-      padding: 10px 16px;
-      border-radius: 12px;
+      padding: 9px 15px;
+      border-radius: 11px;
       text-decoration: none;
       font-size: 13px;
       font-weight: 700;
       color: #ffffff;
-      background: #22c55e;
+      background: #16a34a;
     }
     .action-btn.blue { background: #2563eb; }
     .action-btn.off {
@@ -160,13 +158,20 @@
     <div class="hero">
       <img class="logo" src="./assets/icon.png" alt="Khatarnak Khiladi" onerror="this.style.display='none'" />
       <h1>Khatarnak Khiladi</h1>
-      <p class="sub">No PC iOS Sideloading • All Apps, IPAs &amp; 25 Certificate Slots</p>
+      <p class="sub">No-PC AltLoad &amp; SideStore Installer • 25 Certificates + Custom IPAs</p>
       <div class="quick-grid">
         <a class="qbtn q-ss" href="sidestore://source?url=https://samtiger1.github.io/Tiger-installer/source.json">Add to SideStore</a>
-        <a class="qbtn q-json" href="./source.json">Source JSON</a>
-        <a class="qbtn q-tg" href="https://t.me/khatarnakkhiladi0">Telegram</a>
-        <a class="qbtn q-yt" href="https://youtube.com/@khatarnakkhiladi1?si=l89IfwFsCql_4Bwj">YouTube</a>
+        <a class="qbtn q-json" href="./source.json">Open source.json</a>
+        <a class="qbtn q-tg" href="https://t.me/khatarnakkhiladi0">Telegram Channel</a>
+        <a class="qbtn q-yt" href="https://youtube.com/@khatarnakkhiladi1?si=l89IfwFsCql_4Bwj">YouTube Channel</a>
       </div>
+    </div>
+
+    <div class="step-card">
+      <span class="badge">Step 1 • Anti-Revoke</span>
+      <h2 class="step-title">Install AltLoad DNS Profile</h2>
+      <p class="step-desc">Download karke Settings → General → VPN &amp; Device Management se profile install karein.</p>
+      <a class="full-btn" href="./AltLoadDNS.mobileconfig">Download AltLoadDNS.mobileconfig</a>
     </div>
 
     <div class="tabs">
@@ -174,18 +179,18 @@
       <button class="tab-btn" id="tabApps" onclick="switchTab('apps')">Apps &amp; IPAs</button>
     </div>
 
-    <!-- 25 Certificates Panel -->
     <div class="panel active" id="panelCerts">
       <div class="list" id="certList"></div>
     </div>
 
-    <!-- Apps & IPAs Panel -->
     <div class="panel" id="panelApps">
       <div class="list" id="appList"></div>
     </div>
   </div>
 
   <script>
+    const base = "https://samtiger1.github.io/Tiger-installer";
+
     function switchTab(tab) {
       document.getElementById("tabCerts").classList.toggle("active", tab === "certs");
       document.getElementById("tabApps").classList.toggle("active", tab === "apps");
@@ -193,89 +198,80 @@
       document.getElementById("panelApps").classList.toggle("active", tab === "apps");
     }
 
-    // 1) 25 CERTIFICATES SLOTS
-    // Jis certificate ko active karna ho, uska active: true aur url (manifest/OTA link) set karein.
-    const certificates = Array.from({ length: 25 }, (_, i) => {
+    // Jis slot ka signed AltLoad IPA + manifest-X.plist ready ho, uska working: true karein
+    const certs = Array.from({ length: 25 }, (_, i) => {
       const n = i + 1;
       return {
-        name: `Certificate #${n}`,
-        subtitle: n === 1 ? "Viet Nam Rubber Group Limited (Slot #1)" : `Signing Certificate Slot #${n}`,
-        active: false,
-        url: "#"
+        num: n,
+        name: n === 1 ? "AltLoad — Cert #1 (Viet Nam Rubber Group)" : `AltLoad — Cert #${n}`,
+        working: n === 1,
+        url: `itms-services://?action=download-manifest&url=${base}/manifest-${n}.plist`
       };
     });
 
     const certList = document.getElementById("certList");
-    certificates.forEach((c) => {
-      const el = document.createElement("div");
-      el.className = "card";
-      el.innerHTML = `
+    certs.forEach((c) => {
+      const row = document.createElement("div");
+      row.className = "card";
+      row.innerHTML = `
         <div class="left">
           <div>
             <div class="title">${c.name}</div>
-            <div class="desc ${c.active ? "status-ok" : "status-off"}">
-              ${c.active ? "Working — Tap Install" : c.subtitle}
+            <div class="desc ${c.working ? "ok" : ""}">
+              ${c.working ? "Working — Tap Install to get AltLoad" : "Inactive / Not Configured"}
             </div>
           </div>
         </div>
-        <a class="action-btn ${c.active ? "" : "off"}" href="${c.active ? c.url : "#"}">
-          ${c.active ? "Install" : "Unavailable"}
+        <a class="action-btn ${c.working ? "" : "off"}" href="${c.working ? c.url : "#"}">
+          ${c.working ? "Install" : "Unavailable"}
         </a>
       `;
-      certList.appendChild(el);
+      certList.appendChild(row);
     });
 
-    // 2) ALL APPS & IPAs LIST
     const apps = [
       {
         name: "SideStore",
-        desc: "No PC iOS Sideloading & Auto Refresh",
+        desc: "No-PC iOS Sideloading & Auto Refresh",
         icon: "./assets/icon-sidestore.png",
-        btnText: "Download IPA",
+        btn: "Download IPA",
         url: "https://github.com/SideStore/SideStore/releases/latest/download/SideStore.ipa"
       },
       {
-        name: "AltStore Classic",
-        desc: "Official AltStore IPA",
-        icon: "./assets/icon-altstore.png",
-        btnText: "Download IPA",
-        url: "https://cdn.altstore.io/file/altstore/apps/altstore/1_7_2.ipa"
-      },
-      {
         name: "LiveContainer",
-        desc: "Run multiple IPAs without using App IDs",
+        desc: "Run multiple unsigned IPAs without App ID limit",
         icon: "./assets/icon-livecontainer.png",
-        btnText: "Releases",
+        btn: "Releases",
         url: "https://github.com/khanhduytran0/LiveContainer/releases"
       },
       {
         name: "UTM SE",
         desc: "Virtual Machine for iOS",
         icon: "./assets/icon-utm.png",
-        btnText: "Releases",
+        btn: "Releases",
         url: "https://github.com/utmapp/UTM/releases"
       },
       {
         name: "HEXEditor IPA",
         desc: "Uploaded on Telegram @khatarnakkhiladi0",
         icon: "./assets/icon.png",
-        btnText: "Get on TG",
+        btn: "Telegram",
         url: "https://t.me/khatarnakkhiladi0"
       },
       {
         name: "GTA V Custom / Mods",
-        desc: "Latest IPAs & Mods on Telegram",
+        desc: "Latest IPAs & Mods on Telegram @khatarnakkhiladi0",
         icon: "./assets/icon.png",
-        btnText: "Get on TG",
+        btn: "Telegram",
         url: "https://t.me/khatarnakkhiladi0"
       }
     ];
 
     const appList = document.getElementById("appList");
     apps.forEach((a) => {
-      const el = document.createElement("div");
-      el.className = "card";
-      el.innerHTML = `
+      const row = document.createElement("div");
+      row.className = "card";
+      row.innerHTML = `
         <div class="left">
           <img class="app-icon" src="${a.icon}" alt="${a.name}" onerror="this.style.display='none'" />
           <div>
@@ -283,9 +279,9 @@
             <div class="desc">${a.desc}</div>
           </div>
         </div>
-        <a class="action-btn blue" href="${a.url}">${a.btnText}</a>
+        <a class="action-btn blue" href="${a.url}">${a.btn}</a>
       `;
-      appList.appendChild(el);
+      appList.appendChild(row);
     });
   </script>
 </body>
