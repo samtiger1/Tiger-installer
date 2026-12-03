@@ -1,17 +1,61 @@
 {
-  "name": "Tiger Installer",
-  "short_name": "Tiger",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#10131c",
-  "theme_color": "#10131c",
-  "description": "Tiger Installer IPA Manager",
-  "icons": [
+  "name": "Khatarnak Khiladi",
+  "identifier": "com.samtiger1.khatarnakkhiladi.source",
+  "subtitle": "iOS Sideloading & Custom IPAs",
+  "description": "Official IPA & Sideloading Source by Khatarnak Khiladi",
+  "iconURL": "https://samtiger1.github.io/Tiger-installer/assets/icon.png",
+  "website": "https://t.me/khatarnakkhiladi0",
+  "tintColor": "#16A34A",
+  "featuredApps": [
+    "com.SideStore.SideStore"
+  ],
+  "apps": [
     {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "Sideload apps without a PC",
+      "localizedDescription": "Install and refresh IPAs directly on your iPhone without a computer.",
+      "iconURL": "https://samtiger1.github.io/Tiger-installer/assets/icon-sidestore.png",
+      "tintColor": "#7C3AED",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5.8",
+          "date": "2026-12-01",
+          "size": 45000000,
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/latest/download/SideStore.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Khatarnak Custom IPA",
+      "bundleIdentifier": "com.samtiger1.khatarnakkhiladi.ipa",
+      "developerName": "Khatarnak Khiladi",
+      "subtitle": "Custom Modded IPA",
+      "localizedDescription": "Custom modded IPA for iOS.",
+      "iconURL": "https://samtiger1.github.io/Tiger-installer/assets/icon.png",
+      "tintColor": "#16A34A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "size": 50000000,
+          "downloadURL": "https://YOUR_DIRECT_IPA_DOWNLOAD_LINK.ipa"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Welcome to Khatarnak Khiladi",
+      "identifier": "news-khatarnak-khiladi-2026",
+      "caption": "Join Telegram @khatarnakkhiladi0 and subscribe on YouTube for latest updates.",
+      "date": "2026-12-04",
+      "tintColor": "#16A34A",
+      "url": "https://t.me/khatarnakkhiladi0",
+      "notify": true
     }
   ]
 }
